@@ -37,37 +37,41 @@ It's just a little project, but if you're into minimal browsers with good privac
 
 ## Download
 
-Alpha builds are in the [`EloyAlphaBuilds`](EloyAlphaBuilds/) folder. These are early versions, so expect some bugs.
+Alpha builds are in the [`Builds`](Builds/) folder. These are early versions, so expect some bugs.
 
 Check [System Requirements](System%20Requirements.md) to see if your system can run it.
 
 ## Building it yourself
 
-The source code is in `EloyAlphaBuilds/librewolf-source/`
+The source code is in `Builds/0.0.1/librewolf-source/`
 
 ```bash
 # Clone the repo
-git clone https://github.com/Tekalu-Tech/Eloy-Browser.git
+git clone https://codeberg.org/Tekalu/Eloy-Browser.git
 cd Eloy-Browser
 
 # Go to the source
-cd EloyAlphaBuilds/librewolf-source
+cd Builds/0.0.1/librewolf-source
 
 # Build it (you'll need the usual browser build tools)
 # Follow LibreWolf's build instructions
+make build
 ```
 
 You'll need the standard browser build tools (Git, Python, etc.). It's basically the same as building LibreWolf.
+
+**For detailed build instructions, see the [LibreWolf documentation](https://librewolf.net/docs/).**
 
 ## What's in here?
 
 ```
 Eloy-Browser/
-├── EloyAlphaBuilds/           # Alpha builds and source code
-│   └── librewolf-source/      # The actual source (build from here!)
+├── Builds/                    # Version builds
+│   └── 0.0.1/                
+│       └── librewolf-source/  # The actual source (build from here!)
 ├── Website/                   # Project website
-├── WebsiteClaude/            # Another website version
-├── website-react/            # React website
+├── WebsiteClaude/            # Official website (primary)
+├── website-react/            # React website version
 ├── source/                   # Old source location
 ├── starborn/                 # Some other stuff
 ├── default*.png              # Icons
@@ -76,7 +80,7 @@ Eloy-Browser/
 
 ## Website
 
-There's a website somewhere in those folders. Multiple versions actually, because why not.
+**WebsiteClaude** is the official website. The other website folders are kept for reference/development.
 
 ## Contributing
 
@@ -103,7 +107,7 @@ Basically you can use it, modify it, and share it. Just follow the license terms
 
 ## Roadmap (maybe)
 
-- [ ] Finish alpha testing
+- [ ] Finish alpha testing (manual testing: edit → build → package → run → repeat)
 - [ ] Add some custom features
 - [ ] Make it work on all platforms
 - [ ] Stable release someday
@@ -113,10 +117,14 @@ Basically you can use it, modify it, and share it. Just follow the license terms
 
 It's in alpha. Things might break. Don't rely on it for anything critical yet.
 
+## Documentation
+
+For build instructions, configuration, and troubleshooting, refer to the **[LibreWolf documentation](https://librewolf.net/docs/)** as Eloy Browser is based on LibreWolf.
+
 ---
 
 <div align="center">
 
 **Made by Tekalu-Tech and Br34thless**
 
-Star it if you want ⭐
+Star it if you want ⭐</div>

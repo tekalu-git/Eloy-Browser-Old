@@ -28,7 +28,7 @@ def script_exit(statuscode):
     if (time.time() - start_time) > 60:
         # print elapsed time
         elapsed = time.strftime("%H:%M:%S", time.gmtime(time.time() - start_time))
-        print("\n\aElapsed time: {elapsed}")
+        print(f"\n\aElapsed time: {elapsed}")
         sys.stdout.flush()
 
     sys.exit(statuscode)
@@ -186,7 +186,7 @@ def librewolf_patches():
         print(f"{source_path} {'>' if write_mode == 'w' else '>>'} {target_path}")
 
         with open(target_path, write_mode) as target_file:
-            with open(source_path, "r") as source_file:
+            with open(source_file, "r") as source_file:
                 target_file.write(("\n\n" if write_mode == "a" else "") + source_file.read())
 
     leave_srcdir()
